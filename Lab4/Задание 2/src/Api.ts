@@ -8,7 +8,6 @@ export interface PostDTO {
     body: string
 };
 
-
 /**
  * Вспомогательный интерфейс для объекта "комментарий"
  */
